@@ -9,5 +9,4 @@ header h1 {font-size:2rem ; color: #ffffff; padding-top: 63px;}
 .text_box {background: none; border-bottom: 2px solid #ffffff; width: 341px; color: #ffffff; padding-left: 3px;}
 #plus_btn {padding-top: 20px; color: #ffffff; font-size: 1.75rem;}
 #plus_btn:hover svg {background-color:#E3E3E3 ; border-radius: 20px;}
-
 .check_box {display: none;}
